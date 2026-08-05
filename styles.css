@@ -6,12 +6,12 @@ button, input { font: inherit; }
 .clock { min-height: 100vh; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; padding: max(22px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(26px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left)); overflow: hidden; font-family: var(--clock-font); }
 .topbar, .bottom-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; position: relative; }
 .date, .weekday { margin: 0; color: var(--accent); text-shadow: 0 0 14px rgba(0,229,229,.7); text-transform: uppercase; font-weight: 400; }
-.date { position: absolute; left: 50%; transform: translateX(-50%); font-size: clamp(1.5rem, 5vw, 2.8rem); letter-spacing: .12em; white-space: nowrap; }
+.date { position: absolute; left: 50%; transform: translateX(-50%); font-size: clamp(2.8rem, 9vw, 5.5rem); letter-spacing: .12em; white-space: nowrap; }
 .time { align-self: center; justify-self: center; color: var(--accent); font-family: var(--clock-font); font-size: clamp(7rem, 38vw, 18rem); font-weight: 400; line-height: .82; letter-spacing: .04em; text-indent: 0; font-variant-numeric: tabular-nums; white-space: nowrap; text-shadow: 0 0 16px rgba(0,229,229,.75), 0 0 48px rgba(0,229,229,.25); }
 .no-neon .date, .no-neon .weekday { text-shadow: none; }
 .no-neon .time { text-shadow: none; }
 .weekday { font-size: clamp(2.8rem, 9vw, 5.5rem); }
-.weather { display: flex; align-items: center; gap: .35em; font-family: var(--clock-font); font-size: clamp(1.5rem, 5vw, 2.8rem); font-weight: 400; letter-spacing: .04em; white-space: nowrap; }
+.weather { display: flex; align-items: center; gap: .35em; font-family: var(--clock-font); font-size: clamp(2rem, 6vw, 3.8rem); font-weight: 400; letter-spacing: .04em; white-space: nowrap; }
 .icon-button { border: 0; padding: .35rem; color: var(--muted); background: transparent; cursor: pointer; font-family: Arial, sans-serif; font-size: 1.8rem; line-height: 1; }
 button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .settings[hidden] { display: none; }
@@ -28,4 +28,4 @@ select { min-height: 2.5rem; padding: .4rem; border: 1px solid #637070; border-r
 .secondary-button { border: 1px solid #677575; color: #f5ffff; background: transparent; }
 .save-button { border: 0; color: #001313; background: var(--accent); font-weight: 800; }
 .status { min-height: 1.1rem; margin: -.45rem 0 0; color: var(--muted); font-size: .85rem; }
-@media (orientation: landscape) { .clock { grid-template-rows: auto 1fr auto; padding-block: max(18px, env(safe-area-inset-top)); } .topbar { align-self: stretch; } .bottom-row { align-self: stretch; justify-content: flex-start; } .date { font-size: clamp(1.5rem, 3.4vw, 2.8rem); } .weekday { font-size: clamp(2.8rem, 7vw, 5rem); } .weather { font-size: clamp(1.5rem, 3.4vw, 2.8rem); } .time { font-size: min(40vw, 45vh); } }
+@media (orientation: landscape) { .clock { grid-template-rows: auto 1fr auto; padding-block: max(18px, env(safe-area-inset-top)); } .topbar { align-self: stretch; } .bottom-row { align-self: stretch; justify-content: flex-start; } .date, .weekday { font-size: clamp(2.8rem, 7vw, 5rem); } .weather { font-size: clamp(2rem, 5vw, 3.8rem); } .time { font-size: min(40vw, 45vh); } }
